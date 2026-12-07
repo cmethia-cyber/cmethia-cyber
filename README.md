@@ -13,46 +13,6 @@ My accounting and auditing background shapes how I approach security: I look for
 - **PHP2Shell: The Hartwell Breach
 
 
-
-
-
-
-
-ATT&CK coverage
-Observed, attempted and probable techniques are mapped in `docs/mitre-attack.md`. Tactics covered: Reconnaissance, Initial Access (probable), Execution, Persistence, Defense Evasion (attempted), Discovery, Credential Access, Collection, Command and Control, Exfiltration (probable).
----
-Limits of this analysis
-No response bodies. Exfiltration can be sized and inferred, not proven. See `docs/telemetry-gaps.md`.
-Zero-result searches (E15) are a visibility limit, not proof that something did not happen.
-Some screenshots truncate timestamps to the minute. Where seconds are not visible I give minutes.
-Not assessed: `HartwellAudit_CL`, `HartwellAuth_CL`, WordPress core-file integrity, and the source host 192.168.1.100 itself.
----
-Repository map
-```
-README.md                  this file
-docs/
-  findings.md              ten findings with evidence and reasoning
-  timeline.md              full timeline with sources and grades
-  evidence-index.md        annotated screenshots E1 to E15 and their limits
-  response-plan.md         contain, eradicate, recover, improve
-  telemetry-gaps.md        what the data cannot tell us
-  mitre-attack.md          technique mapping
-  iocs.md  iocs.csv        indicators and where each was seen
-  lessons-learned.md       what the evidence taught about method
-detections/                six KQL rules and a README
-queries/                   the hunt queries, in the order I used them
-tools/decode_hmg_debug.py  decodes the X-HMG-Debug header safely (never executes it)
-assets/                    annotated evidence and diagrams
-```
-Reproducing the hunt
-Workspace: `LAW-HuntPractice`, run through Defender Advanced Hunting.
-Window: 23 October 2026, 04:00 to 16:00 UTC.
-Tables: `HartwellApache_CL`, `HartwellApacheError_CL`, `HartwellSysmon_CL`, `HartwellAudit_CL`, `HartwellHTTPEnriched_CL`, `HartwellSyslog_CL`, `HartwellAuth_CL`.
-Filter on `OriginalTime`, not `TimeGenerated`. `TimeGenerated` is ingestion time in this data.
-Run `<table> | getschema` first. Column names in the queries come from my screenshots and may differ in your copy.
-Author
-Written by `<Celia Methia>`. Questions and corrections are welcome as issues.
-Licensed under the MIT License (see `LICENSE`).
 - **[Network Segmentation & Edge Firewall Lab](https://github.com/YOUR-USERNAME/network-segmentation-firewall-lab)**
   *GNS3 · OPNsense · VLANs:* split a flat network into 4 VLANs and limited internet exposure to a single web server.
 
