@@ -20,7 +20,7 @@ My accounting and auditing background shapes how I approach security: I look for
 - **[PHP2Shell: The Hartwell Breach (Web Server Compromise Hunt)](https://github.com/YOUR-USERNAME/threat-hunt-php2shell-hartwell)**
   *Microsoft Sentinel · Log Analytics · KQL:* traced a web server compromise from initial access to a PHP web shell, then documented the findings and IOCs.
   
-  ## 🚨 Network Security & Infrastructure
+  ## 🌐 Network Security & Infrastructure
 - [Network Segmentation & Edge Firewall Lab](https://github.com/cmethia-cyber/network-segmentation-firewall-lab): GNS3 · OPNsense · VLANs. Split a flat network into 4 VLANs and limited internet exposure to a single web server.
 - **[Network Segmentation & Edge Firewall Lab](https://github.com/YOUR-USERNAME/network-segmentation-firewall-lab)**
   *GNS3 · OPNsense · VLANs:* split a flat network into 4 VLANs and limited internet exposure to a single web server.
