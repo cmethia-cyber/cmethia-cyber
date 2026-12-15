@@ -12,8 +12,8 @@ My accounting and auditing background shapes how I approach security: I look for
 
 - **[Vulnerability Management Program Implementation](https://github.com/YOUR-USERNAME/vulnerability-management-program)**
   *Tenable · Azure:* scanned an Azure Windows Server VM, prioritized the findings and remediated them following a written VM policy.
-- **[Linux Workstation Hardening & Internal PKI](https://github.com/YOUR-USERNAME/linux-hardening-and-pki)**
-  *Bash · OpenSSL · NIST SP 800-70:* wrote a hardening script that checks its own results, and built a root CA that issues server certificates.
+  - **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
+
 
   ## 🚨 Threat Hunting & Security Operations
 
