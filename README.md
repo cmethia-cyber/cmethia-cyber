@@ -10,7 +10,7 @@ My accounting and auditing background shapes how I approach security: I look for
 
 ## ⚠️ Vulnerability Management
 
-- **[Vulnerability Management Program Implementation](https://github.com/YOUR-USERNAME/vulnerability-management-program)**
+- **[End-to-End Vulnerability Management Implementation](https://github.com/YOUR-USERNAME/vulnerability-management-program)**
   *Tenable · Azure:* scanned an Azure Windows Server VM, prioritized the findings and remediated them following a written VM policy.
 - **[Scripted Vulnerability Remediations (PowerShell, Bash & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
 
