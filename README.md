@@ -8,19 +8,19 @@ My accounting and auditing background shapes how I approach security: I look for
 
 <hr/>
 
-## 🚨 Threat Hunting & Security Operations
-
-- **[PHP2Shell: The Hartwell Breach (Web Server Compromise Hunt)](https://github.com/YOUR-USERNAME/threat-hunt-php2shell-hartwell)**
-  *Microsoft Sentinel · Log Analytics · KQL:* traced a web server compromise from initial access to a PHP web shell, then documented the findings and IOCs.
-- **[Network Segmentation & Edge Firewall Lab](https://github.com/YOUR-USERNAME/network-segmentation-firewall-lab)**
-  *GNS3 · OPNsense · VLANs:* split a flat network into 4 VLANs and limited internet exposure to a single web server.
-
 ## ⚠️ Vulnerability Management
 
 - **[Vulnerability Management Program Implementation](https://github.com/YOUR-USERNAME/vulnerability-management-program)**
   *Tenable · Azure:* scanned an Azure Windows Server VM, prioritized the findings and remediated them following a written VM policy.
 - **[Linux Workstation Hardening & Internal PKI](https://github.com/YOUR-USERNAME/linux-hardening-and-pki)**
   *Bash · OpenSSL · NIST SP 800-70:* wrote a hardening script that checks its own results, and built a root CA that issues server certificates.
+
+  ## 🚨 Threat Hunting & Security Operations
+
+- **[PHP2Shell: The Hartwell Breach (Web Server Compromise Hunt)](https://github.com/YOUR-USERNAME/threat-hunt-php2shell-hartwell)**
+  *Microsoft Sentinel · Log Analytics · KQL:* traced a web server compromise from initial access to a PHP web shell, then documented the findings and IOCs.
+- **[Network Segmentation & Edge Firewall Lab](https://github.com/YOUR-USERNAME/network-segmentation-firewall-lab)**
+  *GNS3 · OPNsense · VLANs:* split a flat network into 4 VLANs and limited internet exposure to a single web server.
 
 ## 📋 Governance, Risk & Compliance (GRC)
 
